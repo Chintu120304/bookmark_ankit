@@ -1,0 +1,80 @@
+*{
+  margin:0%;
+  padding:0%;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.container{
+    height: 630px;
+    width: 630px;
+    margin: 10px auto;
+}
+.container1,
+.container3{
+    height: 45%;
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+}
+.container2{
+    height: 10%;
+    width: 100%;
+}
+.row1-col1,
+.row1-col3,
+.row3-col1,
+.row3-col3{
+    height: 100%;
+    width: 45%;
+    border-radius: 25px;
+    /* border: 1px solid red; */
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 22px 15px 30px rgb(13, 1, 38),10px -6px 10px rgb(0, 0, 255);
+
+}
+.row1-col1:hover,
+.row1-col3:hover,
+.row3-col1:hover,
+.row3-col3:hover{
+    box-shadow:-10px 6px 10px rgb(0, 0, 255), -22px -15px 30px rgb(13, 1, 38);
+
+}
+.row1-col2,
+.row3-col2{
+    height: 100%;
+    width: 10%;
+}
+
+.img {
+    height: 60%;
+    width: 100%;
+    /* background-image: url("youtube_img.jpg"); */
+    background-size: cover;
+    display: flex;
+    background-repeat: no-repeat;
+    
+}
+.text{
+    text-align: center;
+    font-size: xx-large;
+}
+.text p{
+    color: rgb(15, 44, 2);
+        margin-bottom: 10px;
+
+}
+.text a{
+    border-radius: 6px;
+    color: rgb(245, 243, 248);
+    /* border: .5px solid yellow; */
+    background-color: rgb(22, 5, 109);
+    box-shadow: 0 2px 25px black, 3px 35px 60px rgb(56, 3, 3);
+}
+.text a:hover{
+    box-shadow: 36px 2px 25px rgb(220, 226, 44), 3px 35px 60px rgb(233, 77, 5);
+}
